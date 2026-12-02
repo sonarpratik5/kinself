@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kinself</title>
+  <meta name="description" content="Learn how Kinself stores your plans and settings and what happens when you export, use read-aloud, or send feedback." />
+  <style>
+    :root {
+      --canvas: #FAF8F5;
+      --surface: #FFFFFF;
+      --border: #EAE5DD;
+      --sage: #285A43;
+      --sage-soft: #D7EBE0;
+      --ink: #23272B;
+      --ink-muted: #5C656D;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #0B0E0D;
+        --surface: #151A18;
+        --border: #28312D;
+        --sage: #8FD1B3;
+        --sage-soft: #1C3328;
+        --ink: #EDF1EE;
+        --ink-muted: #A4B0A8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 44px 24px 72px;
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 24px;
+      color: var(--sage);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    h1 {
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+    }
+    .updated {
+      color: var(--ink-muted);
+      font-size: 0.9rem;
+      margin: 0 0 28px;
+    }
+    .summary {
+      background: var(--sage-soft);
+      color: var(--sage);
+      border-radius: 16px;
+      padding: 16px 20px;
+      font-weight: 600;
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 1.18rem;
+      margin: 28px 0 8px;
+    }
+    p, li {
+      color: var(--ink-muted);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: var(--sage);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="index.html">← Back to Kinself</a>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: November 2026</p>
+
+    <div class="summary">
+      Kinself stores your plans and check-ins on your device. You can choose to share an export, use read-aloud, or send feedback.
+    </div>
+
+    <h2>1. Accounts and analytics</h2>
+    <p>
+      Kinself does not require an account or use advertising trackers, usage analytics, or a developer-operated cloud database.
+    </p>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>
+      Kinself saves plans, including medication plan details you enter, rehearsal text, completion records, energy check-ins, and preferences in its private Android storage. The app uses these records to show plans, progress, widgets, and reminders.
+    </p>
+    <ul>
+      <li><strong>Exporting your data:</strong> You may optionally export a CSV or JSON copy of your local records using Android's system share sheet. Where you save or share that exported file is entirely under your control.</li>
+      <li><strong>Deleting your data:</strong> Delete a plan from the app, or clear app storage to remove all records stored by Kinself on that device. Manage exported copies wherever you saved or shared them.</li>
+      <li><strong>Android system backup:</strong> Kinself disables Android Auto Backup and excludes its private records from Android device transfer. Use Export data in Settings to keep a copy.</li>
+    </ul>
+
+    <h2>3. Device Permissions Used</h2>
+    <ul>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional):</strong> Used solely if you choose to enable gentle reminder notifications (1–3 per day inside your chosen reminder hours). You can choose "None" for a widget-only experience.</li>
+      <li><strong>Network state (<code>ACCESS_NETWORK_STATE</code>, optional feature):</strong> Lets Android check whether the device is connected. Kinself can use connection changes for the optional leaving-home reminder.</li>
+      <li><strong>Boot completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used locally to restore your scheduled reminders and home-screen widgets after a phone restart.</li>
+      <li><strong>Wake lock (<code>WAKE_LOCK</code>):</strong> Used locally by Android's built-in background scheduler (WorkManager) so scheduled reminder and home-screen widget updates finish reliably. It is not used for network activity or tracking.</li>
+    </ul>
+
+    <h2>4. Optional services and feedback</h2>
+    <p>
+      If you use Read aloud, Kinself passes your plan text to your Android text-to-speech engine. Whether that engine processes the text offline depends on your installed engine and voice. Links to studies in Learn open in your browser.
+    </p>
+
+    <p>Send feedback opens an email draft with the device model, Android version, and app version. You can review and edit the draft before sending. If you send email to support, the developer receives your address and message to handle your request.</p>
+
+    <h2>5. Intended audience</h2>
+    <p>
+      Kinself is designed for adults managing everyday plans and routines.
+    </p>
+
+    <h2>6. Wellness Positioning</h2>
+    <p>
+      Kinself is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. Consult a healthcare professional for medical advice, diagnosis, or treatment. See our <a href="terms.html">Terms &amp; Disclaimers</a> for full details and cited research.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      The developer will update this policy when the app changes how it handles data.
+    </p>
+
+    <h2>8. Website Hosting (GitHub Pages)</h2>
+    <p>
+      This static website is hosted via GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA). When you load these web pages, your browser automatically transmits technical access data (such as your IP address, date/time, and browser user agent) to GitHub's servers so the page can be delivered. Processing is based on Art. 6(1)(f) GDPR (legitimate interest in secure, reliable website delivery). Data transfers to the United States are governed by GitHub's certification under the EU–US Data Privacy Framework. The Kinself Android app itself does not connect to GitHub Pages or transmit device data.
+    </p>
+
+    <h2>9. Contact</h2>
+    <p>
+      Kinself is provided by Pratik Sonar. For questions or privacy requests, email <a href="mailto:sonarpratik05@gmail.com">sonarpratik05@gmail.com</a>. Legal notices: <a href="terms.html">Terms &amp; Disclaimers</a>.
+    </p>
+  </main>
+</body>
+</html>
